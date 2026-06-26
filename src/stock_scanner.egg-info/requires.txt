@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+redis
+websockets
+aiohttp
+pydantic
+pydantic-settings
+python-dotenv
+structlog
